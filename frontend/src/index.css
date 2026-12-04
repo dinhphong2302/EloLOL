@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@theme {
+  --color-op-bg: #1C1C1F;
+  --color-op-card: #282830;
+  --color-op-card-hover: #31313C;
+  --color-op-border: #31313C;
+  --color-op-border-strong: #424254;
+  --color-op-blue: #5383E8;
+  --color-op-blue-bg: #28344E;
+  --color-op-red: #E84057;
+  --color-op-red-bg: #59343B;
+  --color-op-gold: #E8A63C;
+  --color-op-green: #00BBA3;
+  --color-op-text: #F2F2F5;
+  --color-op-muted: #9E9EB1;
+  --color-op-subtle: #7B7A8E;
+
+  --font-sans: "Inter", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", "Inter", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    background-color: #1C1C1F;
+    color: #F2F2F5;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    background-color: #1C1C1F;
+    min-height: 100vh;
+    font-size: 13px;
+    line-height: 1.45;
+  }
+}
+
+.font-mono-num {
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1, "lnum" 1;
+}
+
+/* Flat OP.GG Data-Dense Card (replaces glass-card) */
+.op-card,
+.glass-card {
+  background-color: #282830;
+  border: 1px solid #31313C;
+  border-radius: 4px;
+}
+
+.op-card-hover,
+.glass-card-hover {
+  transition: background-color 120ms ease, border-color 120ms ease;
+}
+.op-card-hover:hover,
+.glass-card-hover:hover {
+  background-color: #2E2E38;
+  border-color: #424254;
+}
+
+/* Flat neutral canvas — no AI grid or glow */
+.esports-grid-bg {
+  background-color: #1C1C1F;
+}
+
+/* Match row semantic backgrounds */
+.op-match-win {
+  background-color: #28344E;
+  border-color: #2F436E;
+}
+.op-match-win:hover {
+  background-color: #2D3B59;
+}
+
+.op-match-loss {
+  background-color: #59343B;
+  border-color: #703C47;
+}
+.op-match-loss:hover {
+  background-color: #633A42;
+}
+
+/* Compact dark scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #1C1C1F;
+}
+::-webkit-scrollbar-thumb {
+  background: #3B3B47;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #515163;
+}

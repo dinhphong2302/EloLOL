@@ -1,0 +1,22 @@
+# Secrets & environment
+.env
+.env.local
+.env.*.local
+
+# SQLite databases
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Python caches & tests
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Node / Frontend build artifacts
+node_modules/
+frontend/dist/
+*.tsbuildinfo
